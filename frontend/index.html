@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat - Gemma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-header">
+            <h1>💬 AI Chat с Gemma</h1>
+            <div class="status" id="status">
+                <span class="status-indicator" id="status-indicator"></span>
+                <span id="status-text">Подключение...</span>
+            </div>
+        </div>
+
+        <div class="chat-messages" id="chat-messages">
+            <div class="message ai-message">
+                <div class="message-content">
+                    <strong>AI:</strong> Привет! Я AI ассистент на базе Gemma. Чем могу помочь?
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-input-container">
+            <textarea
+                id="message-input"
+                placeholder="Введите ваше сообщение..."
+                rows="3"
+            ></textarea>
+            <button id="send-button" disabled>
+                <span id="button-text">Отправить</span>
+                <span id="button-loader" class="loader hidden"></span>
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
